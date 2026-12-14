@@ -1,0 +1,242 @@
+body {
+  box-sizing: border-box;
+}
+#formsDiv {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  background-color: white;
+  justify-content: center;
+  height: auto;
+  min-width: auto;
+  width: 68%;
+  grid-column: 1;
+  padding: 1.5rem;
+}
+#formsHeader {
+  box-shadow: 0 3px 10px grey;
+  border: 3px solid rgb(180, 165, 165);
+  border-radius: 15px;
+}
+#expenseForm,
+#incomeForm {
+  margin: auto;
+  height: auto;
+  width: auto;
+  flex: 1 1 300px;
+
+  padding-inline: 1rem;
+}
+#incomeForm input {
+  margin-bottom: 10px;
+  width: 100%;
+  min-height: 10px;
+  height: 30px;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+#incomeForm input:focus {
+  box-shadow: 0 4px 17px grey;
+}
+.buttons {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  min-width: 50px;
+  width: auto;
+  height: auto;
+  min-height: 20px;
+  text-align: center;
+  padding: 5px 5px 5px 5px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-color: rgb(64, 16, 196);
+  transition: all 0.5s ease-in-out;
+}
+.buttons:focus,
+.buttons:hover {
+  background-color: black;
+  cursor: pointer;
+}
+.buttons:focus {
+  transform: scale(1.1);
+}
+.buttons:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+.buttonDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#incomeP,
+#expenseP {
+  cursor: pointer;
+  background-color: rgb(186, 212, 186);
+  min-width: 50px;
+  width: 100px;
+  padding-top: 3px;
+  text-align: center;
+  border-radius: 10px;
+  min-height: 10px;
+  height: 25px;
+  transition: all 0.5s ease-in-out;
+}
+#incomeP:focus,
+#expenseP:focus {
+  background-color: rgb(45, 45, 182);
+  color: white;
+}
+.expenseInputs {
+  width: 100%;
+  min-height: 10px;
+  height: 20px;
+  border-radius: 10px;
+}
+.expenseInputs:focus {
+  box-shadow: 0 4px 17px grey;
+}
+#dateInput {
+  margin-top: 10px;
+}
+#formGridDiv {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+#categoryANDtransaction {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+.ctaANDtra {
+  width: 85%;
+  padding: 1.5rem;
+  margin-top: 0;
+  flex: 1;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px grey;
+  height: auto;
+  border: 2px solid rgb(219, 195, 195);
+}
+.catTransHeading {
+  padding-top: -1.5vh;
+  text-align: start;
+}
+@media (max-width: 680px) {
+  #formGridDiv {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  #categoryANDtransaction,
+  #formsHeader {
+    grid-column: 1;
+  }
+}
+#spendingSection {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 90%;
+  align-items: stretch;
+}
+.balancesDisplay {
+  min-width: 50px;
+  width: 80%;
+  margin-bottom: 20px;
+  min-height: 20px;
+  padding: 1.5rem;
+  margin-top: 0;
+  flex-wrap: wrap;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px grey;
+}
+#totalIncomeDisplay {
+  background-color: #ecfdf5;
+  color: #10b981;
+  border: 3px solid #a7f3d0;
+}
+#totalExpenseDisplay {
+  background-color: rgb(254, 242, 242);
+  border: 2px solid#fecaca;
+  color: #ef4444;
+}
+@media (max-width: 768px) {
+  #spendingSection {
+    flex-direction: column;
+  }
+}
+@media (max-width: 1080px) {
+  #formsDiv {
+    flex-wrap: wrap;
+  }
+}
+#errorDisplay,
+#successDisplay {
+  position: fixed;
+  top: 10%;
+  left: 20%;
+  background-color: transparent;
+  width: auto;
+  height: auto;
+  color: red;
+  animation: blink 1.2s ease-in-out infinite;
+}
+#successDisplay {
+  color: white;
+  background-color: green;
+  border-radius: 10px;
+}
+@keyframes blink {
+  from {
+    transform: scale(0.7);
+  }
+  to {
+    transform: scale(1.2);
+  }
+}
+.income-text {
+  color: green;
+}
+.expense-text {
+  color: red;
+}
+.transaction-item {
+  border-radius: 10px;
+  border: 2px solid grey;
+  height: auto;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 16px rgb(199, 176, 176);
+  gap: 10px;
+}
+.delete-btn {
+  margin: 10px;
+  width: auto;
+  height: auto;
+  background-color: red;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  transition: 0.3s ease-in-out;
+}
+.delete-btn:hover {
+  background-color: #8f4b4b;
+}
+.delete-btn:focus {
+  background-color: #8f4b4b;
+  transform: scale(0.9);
+}
+#transactionDisplay {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

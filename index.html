@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Personal Expense Tracker.</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1 class="headings" id="mainHeader">
+        <span>💳 </span> Personal Expense Tracker.
+      </h1>
+      <p id="mainParagraph">Track your spending and save smarter.</p>
+    </header>
+    <main>
+      <section id="spendingSection">
+        <div id="totalBalanceDisplay" class="balancesDisplay">
+          <h3>Total Balance</h3>
+          N/A
+        </div>
+        <div id="totalIncomeDisplay" class="balancesDisplay">
+          <h3>Total Income &uarr;</h3>
+          N/A
+        </div>
+        <div id="totalExpenseDisplay" class="balancesDisplay">
+          <h3>Total Expense &darr;</h3>
+          N/A
+        </div>
+        <section id="error">
+          <p id="successDisplay"></p>
+          <p id="errorDisplay"></p>
+        </section>
+      </section>
+      <section id="formAndCategory">
+        <div id="formGridDiv">
+          <div id="formsHeader">
+            <h3>Add New Expense or New Income</h3>
+            <div id="formsDiv">
+              <form id="expenseForm">
+                <p id="expenseP" tabindex="0">Expense</p>
+                <div id="hideExpense" hidden>
+                  <label for="descriptionInput"
+                    >Description<strong>:</strong></label
+                  ><br />
+                  <input
+                    type="text"
+                    id="descriptionInput"
+                    class="expenseInputs allInputs"
+                    name="Description"
+                    minlength="3"
+                    maxlength="150"
+                    ;
+                    placeholder="e.g salary,Cafe,Grocery shopping"
+                  /><br />
+                  <label for="amountInput">Amount<strong>:</strong></label
+                  ><br />
+                  <input
+                    type="number"
+                    id="amountInput"
+                    class="expenseInputs allInputs"
+                    name="Amount"
+                    step="0.0001"
+                    placeholder="$0.00"
+                  /><br />
+                  <label for="categorySelect">Category.</label><br />
+                  <select id="categorySelect" class="allInputs">
+                    <option value="" disabled selected>
+                      Select a category
+                    </option>
+                    <option value="Vacation">Vacation</option>
+                    <option value="Food and dining">Food and Dining</option>
+                    <option value="Subscription">Subscription</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Housing and rent">Housing and rent</option>
+                    <option value="Transportation">
+                      Transportation
+                    </option></select
+                  ><br />
+                  <input
+                    type="date"
+                    id="dateInput"
+                    class="expenseInputs allInputs"
+                    name="Date"
+                  /><br />
+                  <div class="buttonDiv">
+                    <button
+                      type="submit"
+                      id="addTransactionButton"
+                      class="buttons"
+                    >
+                      &plus; Add Expense
+                    </button>
+                  </div>
+                </div>
+              </form>
+              <form id="incomeForm">
+                <p id="incomeP" tabindex="0">Income</p>
+                <div id="hideIncome">
+                  <label for="incomeDescription"
+                    >Description<strong>:</strong></label
+                  >
+                  <input
+                    type="text"
+                    minlength="3"
+                    maxlength="150"
+                    id="incomeDescription"
+                    class="allInputs"
+                    placeholder="e.g Freelance"
+                  />
+                  <label for="incomeAmount">Amount<strong>:</strong></label
+                  ><br />
+                  <input
+                    type="number"
+                    id="incomeAmount"
+                    class="allInputs"
+                    name="IncomeAmount"
+                    placeholder="$0.00"
+                  />
+                  <input
+                    type="date"
+                    id="incomeDate"
+                    class="allInputs"
+                    name="Date"
+                  />
+                  <div class="buttonDiv">
+                    <button id="Incomebutton" class="buttons" type="submit">
+                      &plus; Add Income
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div id="categoryANDtransaction">
+            <div id="categoryDisplay" class="ctaANDtra">
+              <h3>Category Spending</h3>
+            </div>
+            <div id="transactionDisplay" class="ctaANDtra">
+              <h3>Recent Transactions</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
