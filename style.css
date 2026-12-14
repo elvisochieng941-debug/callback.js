@@ -281,3 +281,14 @@ footer
   background-color:#111;
   color:white;
 }
+body.darkTheme {
+    background-color: #111;
+    color: white;
+}
+
+body.darkTheme #formsDiv,
+body.darkTheme .balancesDisplay,
+body.darkTheme .ctaANDtra {
+    background-color: #222;
+    color: white;
+}
