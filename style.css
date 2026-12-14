@@ -88,14 +88,29 @@ body {
   background-color: rgb(45, 45, 182);
   color: white;
 }
-.expenseInputs {
+#hideExpense:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#hideExpense > br {
+  display: none;
+}
+.expenseInputs,
+#hideExpense select {
+  box-sizing: border-box;
   width: 100%;
-  min-height: 10px;
-  height: 20px;
+  min-height: 2.5rem;
+  height: auto;
+  padding: 0.5rem 0.75rem;
   border-radius: 10px;
 }
-.expenseInputs:focus {
+.expenseInputs:focus,
+#hideExpense select:focus {
   box-shadow: 0 4px 17px grey;
+}
+#hideExpense .buttons {
+  margin: 0.5rem 0 0;
 }
 #dateInput {
   margin-top: 0 auto;
