@@ -259,3 +259,11 @@ body {
 {
   margin-top:10px auto;
 }
+footer
+{
+  text-align: center;
+  background-color:#111;
+  color: white;
+  width:auto;
+  height:auto;
+}
