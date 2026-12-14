@@ -91,7 +91,7 @@ body {
 #hideExpense:not([hidden]) {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 10px;
 }
 #hideExpense > br {
   display: none;
