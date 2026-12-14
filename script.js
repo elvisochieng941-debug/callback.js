@@ -281,11 +281,11 @@ themeButton.addEventListener("click",function()
                              {
                                if(body.classList.contains("darkTheme"))
                                {
-                                 themeButton.textContent = "Light Theme";
+                                 themeButton.textContent = "Enable Dark Theme";
                                }
                               else
                                {
-                                  themeButton.textContent = "Dark Theme";
+                                  themeButton.textContent = "Enable Light Theme";
                                }
                                  body.classList.toggle("darkTheme");
                              });
