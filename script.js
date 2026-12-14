@@ -290,4 +290,5 @@ themeButton.addEventListener("click",function()
                                {
                                   themeButton.textContent = "Dark Theme";
                                }
+                                checkTheme = false
                              });
