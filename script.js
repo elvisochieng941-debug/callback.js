@@ -261,7 +261,7 @@ transactionDisplay.addEventListener('click', function (e) {
     return transaction.id === deleteID;
   });
   if (findDeleted !== -1) {
-    const confirmed = confirm(`Do you want to delete thid transaction`);
+    const confirmed = confirm(`Do you want to delete this transaction`);
     if (!confirmed) {
       return;
     }
