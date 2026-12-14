@@ -41,7 +41,7 @@
               <form id="expenseForm">
                 <p id="expenseP" tabindex="0">Expense</p>
                 <div id="hideExpense" hidden>
-                  <label for="descriptionInput"
+                  <label for="descriptionInput" class="expenseLabels"
                     >Expense Description<strong>:</strong></label
                   ><br />
                   <input
@@ -54,7 +54,7 @@
                     ;
                     placeholder="e.g salary,Cafe,Grocery shopping"
                   /><br />
-                  <label for="amountInput">Expense Amount<strong>:</strong></label
+                  <label for="amountInput" class="expenseLabels">Expense Amount<strong>:</strong></label
                   ><br />
                   <input
                     type="number"
@@ -64,7 +64,7 @@
                     step="0.0001"
                     placeholder="$0.00"
                   /><br />
-                  <label for="categorySelect">Expense Category.</label><br />
+                  <label for="categorySelect" class="expenseLabels">Expense Category.</label><br />
                   <select id="categorySelect" class="expenseInputs allInputs">
                     <option value="" disabled selected>
                       Select a category
@@ -78,7 +78,7 @@
                       Transportation
                     </option></select
                   ><br />
-                  <label for="dateInput">Expense Date<strong>:</strong></label><br>
+                  <label for="dateInput" class="expenseLabels" >Expense Date<strong>:</strong></label><br>
                   <input
                     type="date"
                     id="dateInput"
