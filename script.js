@@ -277,17 +277,15 @@ transactionDisplay.addEventListener('click', function (e) {
 saveAndRender();
 const themeButton = document.getElementById("themeButton");
 const body = document.querySelector("body");
-const checkTheme = false;
 themeButton.addEventListener("click",function()
                              {
-                               if(checkTheme===true)
+                               if(body.classList.contains("darkTheme"))
                                {
                                  themeButton.textContent = "Light Theme";
                                }
-                               checkTheme = true;
-                                  body.classList.toggle("darkTheme");
                               else
                                {
                                   themeButton.textContent = "Dark Theme";
                                }
+                                 body.classList.toggle("darkTheme");
                              });
