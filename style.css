@@ -293,10 +293,9 @@ body.darkTheme .ctaANDtra {
     background-color: #222;
     color: white;
 }
-@media (prefers-color-theme:dark)
+#mainHeader,#mainParagraph
 {
-  body
-  {
-    background-color:#111;
-  }
+  background:linear-gradient(65deg,red,pink,blue,green,yellow);
+background-clip:text;
+  color: transparent;
 }
