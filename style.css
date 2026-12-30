@@ -293,3 +293,10 @@ body.darkTheme .ctaANDtra {
     background-color: #222;
     color: white;
 }
+@media (prefers-color-theme:dark)
+{
+  body
+  {
+    background-color:#111;
+  }
+}
