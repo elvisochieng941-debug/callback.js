@@ -293,7 +293,7 @@ body.darkTheme .ctaANDtra {
     background-color: #222;
     color: white;
 }
-#mainHeader,#mainParagraph
+header
 {
   background:linear-gradient(65deg,red,pink,blue,green,yellow);
 background-clip:text;
