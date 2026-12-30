@@ -294,9 +294,10 @@ body.darkTheme .ctaANDtra {
     color: white;
 }
 #mainHeader,
-#mainParagraph
-{
-  background:linear-gradient(65deg,red,pink,blue,green,yellow);
-background-clip:text;
+#mainParagraph {
+  background: linear-gradient(65deg, red, pink, blue, green, yellow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   color: transparent;
 }
